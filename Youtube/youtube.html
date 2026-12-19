@@ -10,21 +10,144 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/video.css" />
+    <link rel="stylesheet" href="styles/sidebar.css" />
     <title>Youtube</title>
   </head>
   <body>
-    <input class="search-bar" type="text" placeholder="Search" />
+    <div class="header">
+      <div class="left-section">
+        <img
+          class="hamburger-menu"
+          src="https://supersimple.dev/exercises/youtube/icons/hamburger-menu.svg"
+          alt="menu"
+        />
+        <a href="https://www.youtube.com/" target="_blank">
+          <img
+            class="youtube-logo"
+            src="https://supersimple.dev/exercises/youtube/icons/youtube-logo.svg"
+            alt="youtube-logo"
+          />
+        </a>
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search" />
+        <button class="search-button">
+          <img
+            class="search-icon"
+            src="https://supersimple.dev/exercises/youtube/icons/search.svg"
+            alt="search-logo"
+          />
+          <div class="tooltip">Search</div>
+        </button>
+        <button class="voice-search-button">
+          <img
+            class="voice-search-icon"
+            src="https://supersimple.dev/exercises/youtube/icons/voice-search-icon.svg"
+            alt="voice-logo"
+          />
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img
+            class="upload-icon"
+            src="https://supersimple.dev/exercises/youtube/icons/upload.svg"
+            alt="upload-icon"
+          />
+          <div class="tooltip">create</div>
+        </div>
+        <div class="youtube-apps-icon-container">
+          <img
+            class="youtube-apps-icon"
+            src="https://supersimple.dev/exercises/youtube/icons/youtube-apps.svg"
+            alt="youtube-apps"
+          />
+          <div class="tooltip">YouTube apps</div>
+        </div>
+        <div class="notifications-icon-container">
+          <img
+            class="notifications-icon"
+            src="https://supersimple.dev/exercises/youtube/icons/notifications.svg"
+            alt="notifications"
+          />
+          <div class="notifications-count">3</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+        <div class="profile-picture-container">
+          <img
+            class="current-user-picture"
+            src="https://ih1.redbubble.net/image.858280661.3030/raf,360x360,075,t,fafafa:ca443f4786.jpg"
+            alt="my-channel"
+          />
+          <div class="tooltip">Profile</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- this is sidebar -->
+
+    <div class="sidebar">
+      <div class="siderbar-link">
+        <img
+          src="https://supersimple.dev/exercises/youtube/icons/home.svg"
+          alt="home"
+        />
+        <div>Home</div>
+      </div>
+      <div class="siderbar-link">
+        <img
+          src="https://supersimple.dev/exercises/youtube/icons/explore.svg"
+          alt="explore"
+        />
+        <div>Explore</div>
+      </div>
+      <div class="siderbar-link">
+        <img
+          src="https://supersimple.dev/exercises/youtube/icons/subscriptions.svg"
+          alt="subscriptions"
+        />
+        <div>Subscription</div>
+      </div>
+      <div class="siderbar-link">
+        <img
+          src="https://supersimple.dev/exercises/youtube/icons/originals.svg"
+          alt="originals"
+        />
+        <div>Originals</div>
+      </div>
+      <div class="siderbar-link">
+        <img
+          src="https://supersimple.dev/exercises/youtube/icons/youtube-music.svg"
+          alt="youtube-music"
+        />
+        <div>Youtube Music</div>
+      </div>
+      <div class="siderbar-link">
+        <img
+          src="https://supersimple.dev/exercises/youtube/icons/library.svg"
+          alt="library"
+        />
+        <div>library</div>
+      </div>
+    </div>
+
+    <!-- this is video part -->
 
     <div class="video-grid">
       <div class="video-preview">
         <div class="thumbnail-row">
-          <img
-            class="thumbnail"
-            src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-1.webp"
-            alt="thumbnail"
-          />
+          <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-1.webp"
+              alt="thumbnail"
+            />
+          </a>
+          <div class="video-time">14:20</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -46,11 +169,14 @@
 
       <div class="video-preview">
         <div class="thumbnail-row">
-          <img
-            class="thumbnail"
-            src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-2.webp"
-            alt="thumbnail"
-          />
+          <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-2.webp"
+              alt="thumbnail"
+            />
+          </a>
+          <div class="video-time">8:21</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -70,11 +196,14 @@
 
       <div class="video-preview">
         <div class="thumbnail-row">
-          <img
-            class="thumbnail"
-            src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-3.webp"
-            alt="thumbnail"
-          />
+          <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-3.webp"
+              alt="thumbnail"
+            />
+          </a>
+          <div class="video-time">9:13</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -96,11 +225,14 @@
 
       <div class="video-preview">
         <div class="thumbnail-row">
-          <img
-            class="thumbnail"
-            src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-4.webp"
-            alt="thumbnail"
-          />
+          <a href="https://www.youtube.com/watch?v=094y1Z2wpJg">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-4.webp"
+              alt="thumbnail"
+            />
+          </a>
+          <div class="video-time">22:09</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -122,11 +254,14 @@
 
       <div class="video-preview">
         <div class="thumbnail-row">
-          <img
-            class="thumbnail"
-            src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-5.webp"
-            alt="thumbnail"
-          />
+          <a href="https://www.youtube.com/watch?v=86CQq3pKSUw">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-5.webp"
+              alt="thumbnail"
+            />
+          </a>
+          <div class="video-time">11:17</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -148,11 +283,14 @@
 
       <div class="video-preview">
         <div class="thumbnail-row">
-          <img
-            class="thumbnail"
-            src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-6.webp"
-            alt="thumbnail"
-          />
+          <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-6.webp"
+              alt="thumbnail"
+            />
+          </a>
+          <div class="video-time">19:59</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -174,3 +312,6 @@
     </div>
   </body>
 </html>
+
+
+

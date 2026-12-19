@@ -38,6 +38,27 @@
   column-gap: 16px;
   row-gap: 30px;
 }
+
+/* media code  */
+
+@media (max-width: 800px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 999px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
 .video-time {
   background-color: rgb(0, 0, 0, 0.9);
   color: white;
@@ -101,6 +122,3 @@
   font-size: 12px;
   margin-top: 2px;
 }
-
-
-
